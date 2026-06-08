@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Finah
 
-<!--
-**Finah2/Finah2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning Computer Programming at We Can Academy 
+- I'm interested in Programming.
+- I'm looking to collaborate on beginner-friendly open source projects.
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- Programming 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+-Students Project Management System — A system designed to help manage student projects, track progress, and organize project-related information.
+
+## How to Reach Me
+- Email: finahnyamwaya062@gmail.com
+
+
