@@ -9,10 +9,9 @@
 - Git and GitHub
 - Programming 
 
-## Current Projects
--Students Project Management System — A system designed to help manage student projects, track progress, and organize project-related information.
 
 ## How to Reach Me
 - Email: finahnyamwaya062@gmail.com
+- LinkedIn: N/A
 
 
